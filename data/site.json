@@ -550,6 +550,16 @@
       "minutes": 13,
       "date": "2026-12-01",
       "featured": true
+    },
+    {
+      "slug": "martha-stewart-austenwood-knife-set-review",
+      "title": "Martha Stewart Austenwood 15-Piece Knife Set: Full Review",
+      "description": "A German-steel block built around forged Italian olive wood handles for $99.99, priced between the brand's two acacia-block sets already covered. What the olive wood actually changes versus the acacia-handled Eastwalk and Lockton lines.",
+      "category": "Review",
+      "hero": "hero-martha-stewart-austenwood-knife-set-review",
+      "minutes": 14,
+      "date": "2026-12-02",
+      "featured": true
     }
   ]
 }
