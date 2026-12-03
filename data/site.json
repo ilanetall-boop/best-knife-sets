@@ -560,6 +560,16 @@
       "minutes": 14,
       "date": "2026-12-02",
       "featured": true
+    },
+    {
+      "slug": "syokami-knife-sets-compared",
+      "title": "SYOKAMI's Two Magnetic Block Sets: Foldable Acacia vs Detachable Table Service",
+      "description": "One SYOKAMI set folds its magnetic acacia block flat for storage; the pricier one adds a detachable Damascus-pattern steak knife block built for table service. Two very different ideas of what a magnetic block should do.",
+      "category": "Comparison",
+      "hero": "hero-syokami-knife-sets-compared",
+      "minutes": 14,
+      "date": "2026-12-03",
+      "featured": true
     }
   ]
 }
