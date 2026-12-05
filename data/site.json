@@ -580,6 +580,16 @@
       "minutes": 12,
       "date": "2026-12-04",
       "featured": true
+    },
+    {
+      "slug": "sanmeiho-16-piece-knife-set-review",
+      "title": "SANMEIHO 16-Piece Knife Set: Full Review",
+      "description": "A Japanese-style high-carbon block with a built-in sharpener from a name that appears nowhere else in this catalogue. What sixteen pieces actually gets you, and whether an unfamiliar brand is a risk at this price.",
+      "category": "Review",
+      "hero": "hero-sanmeiho-16-piece-knife-set-review",
+      "minutes": 15,
+      "date": "2026-12-05",
+      "featured": true
     }
   ]
 }
