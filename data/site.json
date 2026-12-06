@@ -590,6 +590,16 @@
       "minutes": 15,
       "date": "2026-12-05",
       "featured": true
+    },
+    {
+      "slug": "imarku-knife-sets-compared",
+      "title": "imarku's Three Other Knife Sets: Honing Rod, Deba Blade and Gyutou Compared",
+      "description": "Beyond the 14-piece gyutou set already reviewed, imarku sells a 15-piece block with a honing rod, a Deba-knife set, and a 15-piece precision-forged gyutou block. Three different blade philosophies under one brand name.",
+      "category": "Comparison",
+      "hero": "hero-imarku-knife-sets-compared",
+      "minutes": 13,
+      "date": "2026-12-06",
+      "featured": true
     }
   ]
 }
