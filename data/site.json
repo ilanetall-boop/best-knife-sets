@@ -600,6 +600,16 @@
       "minutes": 13,
       "date": "2026-12-06",
       "featured": true
+    },
+    {
+      "slug": "hammered-vs-damascus-vs-plain-blade-finish",
+      "title": "Hammered, Damascus or Plain: Does a Textured Blade Finish Actually Change Anything?",
+      "description": "A hammered dimple pattern, a folded Damascus ripple and a plain polished blade all claim to reduce food sticking to the steel. Three sets in this catalogue, one finish each, and what the texture actually does versus what it only looks like it does.",
+      "category": "Honest take",
+      "hero": "hero-hammered-vs-damascus-vs-plain-blade-finish",
+      "minutes": 15,
+      "date": "2026-12-07",
+      "featured": true
     }
   ]
 }
