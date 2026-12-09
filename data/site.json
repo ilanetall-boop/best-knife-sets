@@ -620,6 +620,16 @@
       "minutes": 13,
       "date": "2026-12-08",
       "featured": true
+    },
+    {
+      "slug": "budget-sharpener-blocks-under-55-compared",
+      "title": "Three Sharpener Blocks Under $55: Two McCook Listings and an isheTao Compared",
+      "description": "McCook sells two different 15-piece sharpener blocks under $55 while isheTao undercuts both with a near-identical spec sheet. The fine print that actually separates three listings that read almost the same.",
+      "category": "Comparison",
+      "hero": "hero-budget-sharpener-blocks-under-55-compared",
+      "minutes": 15,
+      "date": "2026-12-09",
+      "featured": true
     }
   ]
 }
