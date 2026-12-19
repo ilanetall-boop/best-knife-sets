@@ -690,6 +690,16 @@
       "minutes": 17,
       "date": "2026-12-18",
       "featured": true
+    },
+    {
+      "slug": "syokami-dual-storage-magnetic-block-review",
+      "title": "SYOKAMI's Dual-Storage Magnetic Block: Full Review",
+      "description": "A third SYOKAMI design that tries to be both an open magnetic strip and a slotted block at once. Whether switching between the two storage styles is a real feature or a compromise that serves neither one well.",
+      "category": "Review",
+      "hero": "hero-syokami-dual-storage-magnetic-block-review",
+      "minutes": 15,
+      "date": "2026-12-19",
+      "featured": true
     }
   ]
 }

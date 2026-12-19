@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SYOKAMI's Dual-Storage Magnetic Block: Full Review</title>
+<meta name="description" content="A third SYOKAMI design that tries to be both an open magnetic strip and a slotted block at once. Whether switching between the two storage styles is a real feature or a compromise that serves neither one well.">
+<link rel="canonical" href="https://best-knife-sets.com/syokami-dual-storage-magnetic-block-review">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Best Knife Sets">
+<meta property="og:title" content="SYOKAMI's Dual-Storage Magnetic Block: Full Review">
+<meta property="og:description" content="A third SYOKAMI design that tries to be both an open magnetic strip and a slotted block at once. Whether switching between the two storage styles is a real feature or a compromise that serves neither one well.">
+<meta property="og:image" content="https://best-knife-sets.com/images/hero-syokami-dual-storage-magnetic-block-review.webp">
+<meta name="theme-color" content="#08191c">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="alternate icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{
+    --ground:#f4f3f6; --surface:#ffffff; --surface-2:#eae9ef;
+    --ink:#121321; --ink-soft:#262741; --muted:#656571; --line:#dcdbe5;
+    --steel:#2a2f93; --steel-deep:#171e66; --steel-tint:#e7e8f6;
+    --brass:#a9803a; --brass-lite:#cfa666; --brass-tint:#f5ecdc;
+    --dark:#080c19; --dark-2:#11172c; --on-dark:#eae9f2; --on-dark-mute:#a1a1b0;
+    --star:#d9a400;
+    --shadow:0 1px 2px rgba(35,16,22,.05),0 22px 48px -26px rgba(35,16,22,.32);
+    --shadow-sm:0 1px 2px rgba(35,16,22,.05),0 10px 24px -16px rgba(35,16,22,.26);
+    --radius:20px; --radius-sm:12px; --maxw:1120px;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --ground:#080714; --surface:#0e0f1e; --surface-2:#131528;
+    --ink:#eae9f2; --ink-soft:#c8c8d7; --muted:#9595a1; --line:#1d1f38;
+    --steel:#847fe2; --steel-deep:#aba7ef; --steel-tint:#11142a;
+    --brass:#d9b36a; --brass-lite:#e7c98c; --brass-tint:#241c0e;
+    --surface-2b:#131528;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 24px 52px -28px rgba(0,0,0,.7);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 12px 26px -18px rgba(0,0,0,.6);
+  }}
+  :root[data-theme="dark"]{
+    --ground:#080714; --surface:#0e0f1e; --surface-2:#131528;
+    --ink:#eae9f2; --ink-soft:#c8c8d7; --muted:#9595a1; --line:#1d1f38;
+    --steel:#847fe2; --steel-deep:#aba7ef; --steel-tint:#11142a;
+    --brass:#d9b36a; --brass-lite:#e7c98c; --brass-tint:#241c0e;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 24px 52px -28px rgba(0,0,0,.7);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 12px 26px -18px rgba(0,0,0,.6);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
+    font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+  a{color:inherit}
+  h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+  .serif{font-family:var(--serif)}
+  p{margin:0 0 1rem}
+  .eyebrow{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+  .tnum{font-variant-numeric:tabular-nums}
+  .stars{color:var(--star);letter-spacing:2px}
+
+  /* ---------- header ---------- */
+  header.site{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ground) 82%,transparent);
+    backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:-.01em}
+  .brand .bn{font-family:var(--serif);font-size:1.16rem}
+  nav.site a{color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:600;letter-spacing:.01em;margin-left:22px;transition:color .2s}
+  nav.site a:hover{color:var(--ink)}
+  @media (max-width:660px){nav.site{display:none}}
+
+  /* ---------- hero (immersive dark, steel light) ---------- */
+  .hero{position:relative;background:radial-gradient(120% 90% at 80% -10%,var(--dark-2),var(--dark) 60%);color:var(--on-dark);overflow:hidden;isolation:isolate}
+  .caustic{position:absolute;inset:-30%;z-index:0;opacity:.5;pointer-events:none;filter:blur(30px);
+    background:
+      radial-gradient(28% 40% at 22% 30%,rgba(232,121,143,.26),transparent 60%),
+      radial-gradient(24% 34% at 74% 24%,rgba(217,179,106,.22),transparent 60%),
+      radial-gradient(30% 42% at 60% 78%,rgba(155,34,71,.30),transparent 62%);
+    animation:drift 22s ease-in-out infinite alternate}
+  .caustic.b{opacity:.35;animation-duration:30s;animation-direction:alternate-reverse;
+    background:
+      radial-gradient(26% 36% at 40% 60%,rgba(243,163,179,.22),transparent 60%),
+      radial-gradient(22% 30% at 85% 70%,rgba(217,179,106,.20),transparent 60%)}
+  @keyframes drift{0%{transform:translate3d(-2%,-1%,0) scale(1)}50%{transform:translate3d(3%,2%,0) scale(1.08)}100%{transform:translate3d(-1%,3%,0) scale(1.04)}}
+  .hero .wrap{position:relative;z-index:1;padding:74px 26px 88px}
+  .hero .eyebrow{color:var(--brass-lite)}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.5rem,1.4rem+4.6vw,4.7rem);letter-spacing:-.02em;max-width:15ch;margin:.5rem 0 0}
+  .hero h1 em{font-style:italic;color:var(--brass-lite)}
+  .hero .lede{font-size:1.24rem;line-height:1.55;color:var(--on-dark-mute);max-width:52ch;margin-top:1.3rem}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:.86rem;color:var(--on-dark-mute)}
+  .hero .meta b{color:var(--on-dark)}
+  .rule{height:1px;background:linear-gradient(90deg,var(--brass),transparent);border:0;margin:26px 0 0;max-width:220px}
+
+  /* ---------- #1 feature (the centerpiece) ---------- */
+  .feature{position:relative;z-index:2;margin:-56px 0 0}
+  .feature .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+    display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden}
+  .feature .left{padding:38px}
+  .feature .kick{display:inline-flex;align-items:center;gap:9px;color:var(--brass-text);font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase}
+  .feature .kick::before{content:"";width:26px;height:1px;background:var(--brass)}
+  .feature h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,1.2rem+2vw,2.7rem);margin:.5rem 0 .2rem}
+  .feature .verdict{color:var(--ink-soft);font-size:1.06rem;margin:.4rem 0 1rem;max-width:44ch}
+  .feature .rl{display:flex;align-items:center;gap:10px;font-size:.92rem;color:var(--muted);margin-bottom:1.2rem;flex-wrap:wrap}
+  .feature .rl b{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--steel);color:#fff;font-weight:700;
+    padding:14px 26px;border-radius:12px;text-decoration:none;box-shadow:var(--shadow-sm);transition:transform .15s,background .2s}
+  .btn:hover{background:var(--steel-deep);transform:translateY(-1px)}
+  .btn .arw{transition:transform .2s}.btn:hover .arw{transform:translateX(3px)}
+  .feature .right{background:linear-gradient(160deg,var(--dark-2),var(--dark));color:var(--on-dark);padding:38px;display:flex;flex-direction:column;justify-content:center;gap:6px;position:relative}
+  .feature .right .lab{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark-mute)}
+  .feature .bigprice{font-family:var(--serif);font-size:clamp(3rem,2rem+4vw,4.4rem);font-weight:600;line-height:1;color:var(--brass-lite)}
+  .feature .bigprice sup{font-size:.4em;top:-1.2em;color:var(--on-dark)}
+  .feature .right .note{color:var(--on-dark-mute);font-size:.92rem;margin-top:6px;max-width:30ch}
+  .feature .right .mono{margin-top:16px;font-family:var(--serif);font-size:1.05rem;color:var(--on-dark)}
+  @media (max-width:820px){.feature .card{grid-template-columns:1fr}.feature .right{order:-1}}
+
+  /* ---------- generic section ---------- */
+  section{padding:44px 0}
+  .kicker{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+  .kicker .eyebrow{color:var(--steel-deep)}
+  .kicker::after{content:"";flex:1;height:1px;background:var(--line)}
+  .h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,1.2rem+1.7vw,2.5rem);letter-spacing:-.01em}
+  .sub{color:var(--muted);max-width:62ch;margin:.6rem 0 0}
+
+  .notes{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:24px}
+  .notes .n{background:var(--surface);padding:24px}
+  .notes .num{font-family:var(--serif);font-size:1.5rem;color:var(--brass-text);line-height:1}
+  .notes h3{font-size:1.02rem;font-weight:750;margin:.5rem 0 .35rem}
+  .notes p{font-size:.9rem;color:var(--muted);margin:0}
+  @media (max-width:820px){.notes{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.notes{grid-template-columns:1fr}}
+
+  /* comparison */
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--surface);margin-top:22px}
+  table{border-collapse:collapse;width:100%;min-width:740px;font-size:.94rem}
+  thead th{background:var(--surface-2);text-align:left;padding:16px;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line)}
+  td{padding:15px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:var(--surface-2)}
+  td.name{font-family:var(--serif);font-weight:600;font-size:1.05rem}
+  .win td{background:var(--brass-tint)}
+  .win td.name{color:var(--brass-text)}
+  .win td:first-child{box-shadow:inset 3px 0 0 var(--brass)}
+  .price{font-weight:800;font-variant-numeric:tabular-nums}
+  .rev{color:var(--muted);font-size:.82rem}
+  .tget{display:inline-block;background:var(--ink);color:var(--surface);font-weight:700;font-size:.8rem;padding:8px 14px;border-radius:9px;text-decoration:none;white-space:nowrap;transition:background .2s}
+  .tget:hover{background:var(--steel-deep);color:#fff}
+
+  /* picks (editorial cards) */
+  .picks{display:flex;flex-direction:column;gap:26px;margin-top:26px}
+  .pick{display:grid;grid-template-columns:96px 1fr auto;gap:26px;align-items:start;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:28px}
+  .pick .rank{font-family:var(--serif);font-size:2.6rem;color:var(--brass-text);line-height:.9;font-weight:600}
+  .pick .rank small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:8px}
+  .pick h3{font-family:var(--serif);font-weight:600;font-size:1.44rem}
+  .pick .who{color:var(--steel-deep);font-weight:700;font-size:.9rem;margin:.25rem 0 .5rem}
+  .pick .rl2{display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--muted);margin-bottom:.7rem;flex-wrap:wrap}
+  .pick .rl2 b{color:var(--ink)}
+  .pick p.body{margin:.2rem 0 0;color:var(--ink-soft)}
+  .quote{border-left:2px solid var(--brass);padding-left:14px;margin:.9rem 0 0;font-family:var(--serif);font-style:italic;color:var(--ink);font-size:1.02rem}
+  .aside{display:flex;flex-direction:column;align-items:flex-end;gap:12px;text-align:right;min-width:150px}
+  .aside .pr{font-family:var(--serif);font-size:2rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+  .aside .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .buy{display:inline-flex;align-items:center;gap:8px;background:var(--steel);color:#fff;font-weight:700;padding:11px 20px;border-radius:10px;text-decoration:none;transition:background .2s,transform .15s;font-size:.92rem}
+  .buy:hover{background:var(--steel-deep);transform:translateY(-1px)}
+  @media (max-width:820px){.pick{grid-template-columns:64px 1fr}.aside{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;text-align:left;border-top:1px solid var(--line);padding-top:16px}}
+
+  /* method / faq */
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:22px}
+  @media (max-width:760px){.cols{grid-template-columns:1fr}}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+  .panel .eyebrow{color:var(--steel-deep)}
+  .panel h3{font-family:var(--serif);font-weight:600;font-size:1.3rem;margin:.5rem 0 .5rem}
+  .panel p{color:var(--muted);margin:0}
+  .faq details{border-top:1px solid var(--line);padding:16px 0}
+  .faq details:first-of-type{border-top:0}
+  .faq summary{cursor:pointer;font-family:var(--serif);font-size:1.12rem;list-style:none;display:flex;justify-content:space-between;gap:14px;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--brass-text);font-family:var(--sans);font-weight:700}
+  .faq details[open] summary::after{content:"–"}
+  .faq p{margin:.8rem 0 0;color:var(--muted)}
+
+  footer.site{margin-top:20px;background:var(--dark);color:var(--on-dark-mute)}
+  footer .wrap{padding:40px 26px}
+  footer .fbrand{font-family:var(--serif);color:var(--on-dark);font-size:1.2rem}
+  footer p{font-size:.84rem;margin:.6rem 0 0;max-width:80ch}
+  footer a{color:var(--brass-lite)}
+  /* imagery */
+  .hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+  .hero .himg{border-radius:20px;border:1px solid rgba(207,166,102,.4);box-shadow:0 30px 60px -30px rgba(0,0,0,.55);width:100%;height:auto;display:block}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:30px}}
+  .fpimg{background:#fff;border-radius:14px;padding:14px;box-shadow:0 12px 28px -14px rgba(0,0,0,.5);width:min(230px,70%);margin-bottom:16px}
+  .fpimg img{width:100%;height:auto;display:block}
+  .aside .pimg{width:150px;height:150px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;align-items:center;justify-content:center}
+  .aside .pimg img{max-width:100%;max-height:100%;display:block}
+  @media (max-width:820px){.aside .pimg{width:96px;height:96px;padding:6px}}
+  td.name{display:flex;align-items:center;gap:12px}
+  .thumb{width:46px;height:46px;flex:0 0 auto;background:#fff;border:1px solid var(--line);border-radius:9px;padding:4px}
+  .thumb img{width:100%;height:100%;object-fit:contain;display:block}
+  :focus-visible{outline:2px solid var(--steel);outline-offset:3px;border-radius:5px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.btn:hover,.buy:hover{transform:none}}
+</style>
+<style>
+  .disclosure{font-size:.85rem;color:var(--on-dark-mute);margin-top:18px;max-width:52ch}
+  .prose p{max-width:68ch}
+  .keep-reading ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .keep-reading li{border-top:1px solid var(--line);padding-top:14px}
+  .keep-reading li:first-child{border-top:0;padding-top:0}
+  .keep-reading a{color:var(--steel-deep);font-weight:700;text-decoration:none}
+  .keep-reading a:hover{text-decoration:underline}
+  .keep-reading span{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
+</style>
+<style id="a11y">:root{--brass-text:#7a5e28;--star:#b07e00}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--brass-text:#e7c98c;--star:#e8b84b}}:root[data-theme="dark"]{--brass-text:#e7c98c;--star:#e8b84b}nav.site a{color:var(--ink-soft)}.stars{color:var(--star)}thead th{color:var(--ink-soft)}.rev{color:var(--ink-soft)}.kick{color:var(--brass-text)}.win td.name{color:var(--brass-text)}a.btn,a.buy,.btn,.buy{background:#262b87 !important;color:#fff !important;text-decoration:none !important}a.btn:hover,a.buy:hover,.btn:hover,.buy:hover{background:#171e66 !important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a.btn,:root:not([data-theme="light"]) a.buy,:root:not([data-theme="light"]) .btn,:root:not([data-theme="light"]) .buy{background:#aaa7ec !important;color:#0c0c29 !important}:root:not([data-theme="light"]) .btn:hover,:root:not([data-theme="light"]) .buy:hover{background:#c5c3f4}}:root[data-theme="dark"] a.btn,:root[data-theme="dark"] a.buy,:root[data-theme="dark"] .btn,:root[data-theme="dark"] .buy{background:#aaa7ec !important;color:#0c0c29 !important}</style>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "yw32d1pfjw");
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-20DRFV9SXG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());gtag('config', 'G-20DRFV9SXG');</script>
+</head>
+<body>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="/" aria-label="Best Knife Sets">
+    <svg class="logomark" width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+      <defs><radialGradient id="lm" cx="34%" cy="26%" r="86%"><stop offset="0" stop-color="#2c319b"/><stop offset=".7" stop-color="#171e66"/><stop offset="1" stop-color="#0f1429"/></radialGradient></defs>
+      <circle cx="20" cy="20" r="19" fill="url(#lm)"/>
+      <circle cx="20" cy="20" r="18.4" fill="none" stroke="#cfa666" stroke-width="1.1" stroke-opacity=".92"/>
+      <circle cx="20" cy="20" r="15.3" fill="none" stroke="#eae9f2" stroke-width=".6" stroke-opacity=".22"/>
+      <path d="M12.4 24.6 24.2 12.2a2.4 2.4 0 0 1 3.4 3.4L15.2 27.4Z" fill="#f0f0f7"/>
+      <path d="M12.4 24.6 15.2 27.4" fill="none" stroke="#2a2f93" stroke-width="1.2"/>
+      <path d="M24.2 12.2 27.6 15.6" fill="none" stroke="#cfa666" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M12.6 29.6h14.8" fill="none" stroke="#cfa666" stroke-width="1.7" stroke-linecap="round"/>
+    </svg>
+    <span class="bn">Best&thinsp;Knife&thinsp;Sets</span>
+  </a>
+  <nav class="site" aria-label="Primary">
+    <a href="/#feature">Top pick</a><a href="/#compare">Compare</a><a href="/#picks">The six</a><a href="/#how">Method</a><a href="/#faq">FAQ</a>
+  <a href="/guides">All guides</a></nav>
+</div></header>
+
+<a id="top"></a>
+<div class="hero">
+  <div class="caustic" aria-hidden="true"></div><div class="caustic b" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Review &middot; SYOKAMI Dual-Storage 15-Piece</span>
+      <h1 class="serif">One Block, Two Ways to <em>Store</em> a Knife.</h1>
+      <p class="lede">SYOKAMI already sells a block that folds away and a block built to travel to the dining table. This third listing tries something different: one block that lets you choose, knife by knife, between an open double-sided magnetic face and a set of zoned slots. We read the listing for this exact ASIN closely, set its stated DIN 1.4116 steel and 15-degree edge against the two SYOKAMI sets we've already covered, and worked out whether offering both storage styles at once is a genuine upgrade or a block that does neither job as well as a dedicated one would.</p>
+      <div class="meta"><span>By <b>Ilane Tall</b></span><span>Updated <b>December 19, 2026</b></span><span>Research-based &mdash; <b>no testing lab, no invented scores</b></span></div>
+      <p class="disclosure">Disclosure: we may earn a commission from qualifying purchases made through the Amazon links on this page, at no additional cost to you.</p>
+      <hr class="rule">
+    </div>
+    <img class="himg" src="/images/hero-syokami-dual-storage-magnetic-block-review.webp" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async" alt="SYOKAMI dual-storage knife block showing an open magnetic face on one side and zoned knife slots on the other">
+  </div>
+</div>
+
+<div class="wrap">
+
+  <!-- OVERVIEW -->
+  <section id="overview" class="prose">
+    <div class="kicker"><span class="eyebrow">The set, in short</span></div>
+    <!-- PICKS-ENCART:START -->
+<aside class="picks-encart" aria-label="The picks in this guide" style="margin:22px 0 26px;padding:14px 18px 6px;border:1px solid rgba(0,0,0,.12);border-radius:12px;background:rgba(0,0,0,.025);max-width:100%;box-sizing:border-box">
+  <p style="margin:0 0 6px;font-weight:700;font-size:.95rem">The picks in this guide</p>
+  <ul style="list-style:none;margin:0;padding:0">
+    <li style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding:10px 0;border-top:1px solid rgba(0,0,0,.09)"><span style="flex:1 1 200px;min-width:0;font-weight:600;line-height:1.35">SYOKAMI 15-Piece Kitchen Knife Set with Dual-Storage Magnetic Block</span><a class="buy" href="https://www.amazon.com/dp/B0HG9WN637?tag=best-knife-sets-20" rel="nofollow sponsored noopener" target="_blank" style="padding:8px 14px;font-size:.85rem;white-space:nowrap">Check price on Amazon</a></li>
+  </ul>
+</aside>
+<!-- PICKS-ENCART:END -->
+<h2 class="h2">What this review is, and what it isn't</h2>
+    <p>This is a single-product review of one listing: the SYOKAMI 15-Piece Kitchen Knife Set with Dual-Storage Magnetic Block, described on Amazon as combining double-sided magnetic and zoned slot storage, DIN 1.4116 steel, full-tang construction, six steak knives, shears and a sharpener, ASIN B0HG9WN637. We don't own this set, haven't cooked with it, and don't run a testing lab that could tell us how the magnetic grip holds up after a year of daily use. What we can do honestly is read SYOKAMI's own listing for this exact ASIN, set its specific published numbers &mdash; the steel designation, the hardness range, the edge angle &mdash; against the two other SYOKAMI magnetic sets we've already compared on this site, and say plainly where a block that tries to do two jobs actually earns that ambition.</p>
+    <p>This is also SYOKAMI's third magnetic block design we've covered, and the first to name a specific steel grade. The <a href="/syokami-knife-sets-compared">foldable acacia block and the detachable table-service block</a> we reviewed together never named a DIN designation for their steel; this listing does. That alone is worth sitting with before getting into the dual-storage pitch itself, because it changes what we can actually verify here compared with the other two.</p>
+  </section>
+
+  <!-- QUICK VERDICT PICK CARD -->
+  <section id="pick">
+    <div class="kicker"><span class="eyebrow">At a glance</span></div>
+    <h2 class="h2">SYOKAMI 15-Piece Dual-Storage Magnetic Block Set</h2>
+    <div class="picks">
+      <article class="pick">
+        <div class="rank">01<small>Two storage styles</small></div>
+        <div>
+          <h3 class="serif">SYOKAMI 15-Piece Kitchen Knife Set with Dual-Storage Magnetic Block</h3>
+          <p class="who">Best for a household split between wanting blades visible and wanting them covered</p>
+          <div class="rl2"><b>DIN 1.4116 steel, HRC 56&ndash;58</b><span>&middot;</span><b>15&deg; edge per side</b><span>&middot;</span><b>Double-sided magnetic + zoned slots</b><span>&middot;</span><span>6 steak knives, shears, sharpener</span></div>
+          <p class="body">The listing states a block that offers open magnetic storage on both of its sides and a set of zoned slots at once, letting you place each knife wherever you prefer rather than committing the whole set to one storage style. The steel is named specifically as DIN 1.4116 high-carbon stainless at HRC 56&ndash;58, with a 15-degree edge per side on the straight-edge knives and a Damascus-pattern finish. That's a more specific steel claim than either of SYOKAMI's other two magnetic sets makes.</p>
+          <p class="quote">The set to buy if you genuinely want both storage styles in one kitchen, not a vague gesture toward flexibility.</p>
+        </div>
+        <div class="aside">
+          <span class="pimg"><img src="/images/amazon-B0HG9WN637.webp" alt="SYOKAMI 15-piece dual-storage magnetic knife block set" width="800" height="800" loading="lazy" decoding="async"></span>
+                    <a class="buy" href="https://www.amazon.com/dp/B0HG9WN637?tag=best-knife-sets-20" rel="nofollow sponsored noopener" target="_blank">Check price &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- WHAT'S IN THE BOX -->
+  <section id="box" class="prose">
+    <div class="kicker"><span class="eyebrow">What's actually in the box</span></div>
+    <h2 class="h2">What's in the 15-piece set &mdash; and what the listing doesn't break down</h2>
+    <p>The listing title states fifteen pieces total, and names three of them specifically: six steak knives, a pair of kitchen shears, and a sharpener. That accounts for eight named pieces plus the block itself, which leaves roughly six or seven pieces &mdash; almost certainly the everyday prep knives, a chef's knife, a santoku or slicer, a utility knife, a paring knife, something serrated &mdash; that the title doesn't itemize by name or blade length. We don't have a knife-by-knife breakdown of that remainder published for this ASIN, so we won't guess which specific shapes make up the rest of the fifteen. That's the same gap we've flagged on other listings in this catalogue that lead with a confident total and don't itemize every piece behind it: open the listing's own product images or bullet points before buying if the exact mix of prep knives matters to your decision.</p>
+    <p>What we can confirm plainly from the listing: full-tang construction, a sharpener included as one of the fifteen pieces, six steak knives, kitchen shears, and the dual-storage block itself. Whether the sharpener is a slot built into the block the way we've seen on other sets, or a separate handheld tool included alongside it, isn't specified in the features we hold for this ASIN &mdash; the title states a sharpener is part of the set, and we're repeating that claim rather than describing a mechanism the listing doesn't actually spell out. If how the sharpener works matters to you, that's a detail worth confirming on the live listing before you buy.</p>
+  </section>
+
+  <!-- THE SWITCH MECHANISM -->
+  <section id="switch" class="prose">
+    <div class="kicker"><span class="eyebrow">How it actually works</span></div>
+    <h2 class="h2">Two storage styles, one block: how the switch actually works</h2>
+    <p>It's worth being precise about what "dual-storage" means here, because it isn't a block that transforms from one shape into another. The listing describes a single block that simply offers two different storage surfaces at the same time: an open magnetic face for knives you want in plain sight, and a set of built-in zoned slots for knives you'd rather keep partly covered. There's no hinge, no fold, no moving part described anywhere in the listing &mdash; the "switch" is a choice you make each time you put a knife away, not a mechanism you operate on the block itself. Place a knife against the magnet, or push it into a slot; the block doesn't care which, because both are built into it permanently and available at the same time.</p>
+    <p>That's a meaningfully different kind of flexibility from either of SYOKAMI's other two sets. The foldable acacia block changes state &mdash; standing on the counter or flattened into a drawer &mdash; and the detachable table-service block changes location, with its steak-knife section physically separating from the main unit. This block doesn't change state or location at all; it offers two storage zones side by side and leaves the choice to you, knife by knife, every time you reach for the block. The listing also describes "dedicated slot zones" that "give different knife types defined positions," which suggests the slotted side isn't a single row of identical cuts but is organized by knife type &mdash; though the listing doesn't specify exactly how many zones or which knife shapes map to which zone, so we won't invent a layout the bullet points don't describe.</p>
+  </section>
+
+  <!-- OPEN MAGNETIC VS ZONED SLOTS -->
+  <section id="comparison" class="prose">
+    <div class="kicker"><span class="eyebrow">Side by side, on the same block</span></div>
+    <h2 class="h2">Open magnetic storage against the zoned slots, side by side</h2>
+    <p>Every other set in this catalogue commits to one storage style for the whole block, which makes this listing an unusually direct way to compare the two styles on their own stated merits, because SYOKAMI is selling both in the same product rather than asking you to choose between two separate purchases. Open magnetic storage, which the listing also describes as "double-sided" with "room to expand," keeps every blade visible and lets you add compatible knives you already own, or oversized shapes like cleavers, butcher knives and long slicers that wouldn't fit a fixed slot. The trade-off, as with any magnetic block, is that the edge sits exposed along an open strip rather than sheathed inside a channel, and the listing states the magnetic grip is "firm" to "resist slipping" without publishing a pull-strength figure we could check that claim against.</p>
+    <p>The zoned slots solve the opposite problem. A knife pushed into a slot has most of its edge covered and travels in and out along a fixed path, which is generally steadier against an accidental knock than relying on magnetic pull alone &mdash; the same trade-off we described when covering SYOKAMI's detachable table-service block, which uses open magnetic storage exclusively and gives up that covered-edge protection entirely. The cost of a slot, on any block, is that it's sized and shaped for a specific knife; an oddly shaped or oversized blade that the magnetic side would happily hold might not fit a zone built for a standard shape. Having both on one block means you're not forced to pick a single trade-off for your entire set: route the knives you reach for constantly, or the ones you want visible, to the magnetic face; route the ones you'd rather keep covered, or that fit the zones cleanly, into the slots.</p>
+  </section>
+
+  <!-- STEEL AND EDGE VS THE OTHER TWO -->
+  <section id="steel" class="prose">
+    <div class="kicker"><span class="eyebrow">The steel, checked against the other two</span></div>
+    <h2 class="h2">DIN 1.4116 steel and the 15-degree edge, checked against the brand's other two sets</h2>
+    <p>DIN 1.4116 is a specific, checkable steel designation &mdash; a German standard for a chromium-molybdenum stainless alloy widely used in mid-range kitchen cutlery, prized for a reasonable balance of edge retention and corrosion resistance rather than for being a premium specialty steel. Naming the standard directly, rather than the vaguer "high-carbon stainless" language most listings default to, is a genuinely more specific claim, and it's one neither of SYOKAMI's other two magnetic sets makes. The listing pairs that designation with a stated HRC 56&ndash;58 hardness range and a 15-degree edge per side on the applicable straight-edge knives, along with a Damascus-pattern finish.</p>
+    <p>Set against the brand's other two listings, the picture is more consistent than it might first appear, even though only this set names the DIN standard. The foldable acacia block states "high-carbon stainless steel" with a 56+ Rockwell hardness and a hand-sanded 15-degree edge &mdash; the same edge angle as this set, and a hardness figure that sits right at the bottom of this set's stated 56&ndash;58 range, just without the specific DIN code attached. The detachable table-service block is the outlier: its own listing states a Damascus-pattern finish and a built-in sharpener but doesn't publish a steel grade or an edge angle at all in the features we hold for that ASIN. So the honest ranking across all three SYOKAMI magnetic sets is this: this dual-storage set is the only one of the three that names a specific steel standard; it shares the same 15-degree edge angle as the foldable block and a hardness range that overlaps it; and the detachable table-service set is the one listing in the lineup that leaves steel and edge angle unstated entirely.</p>
+    <p>What none of the three listings do, including this one, is publish independent third-party verification of the steel grade or the edge angle &mdash; these are manufacturer-stated figures, not lab-certified ones, and we're repeating them as published rather than confirming them ourselves. A 15-degree edge, if it holds, is a narrower, Japanese-leaning grind than the roughly 20-degree angle typical of a German-style blade, which trades some forgiveness against bones and frozen food for a thinner, more precise cut. HRC 56&ndash;58 sits in the sensible mid-range for a kitchen set meant to survive a dishwasher-averse household without being so hard it chips on contact with anything unexpected.</p>
+  </section>
+
+  <!-- FLEXIBILITY VS BULK -->
+  <section id="tradeoff" class="prose">
+    <div class="kicker"><span class="eyebrow">The actual trade-off</span></div>
+    <h2 class="h2">Where a hybrid block adds real flexibility and where it adds bulk</h2>
+    <p>A block built to do two jobs at once has to physically contain both a magnetic surface and a set of slots, and that's not free. The listing doesn't publish the block's footprint or counter depth, so we can't tell you exactly how much more counter space this design needs than a single-purpose block of either kind, but the logic is straightforward: a block with two storage zones built in has more material and more surface area than a block built around only one of them. If your counter is already tight, that's a real cost to weigh against the flexibility, not a hypothetical one.</p>
+    <p>The flexibility itself is genuine for a specific kind of kitchen: one where some knives benefit from being visible and within instant reach &mdash; a chef's knife used constantly, an oddly shaped cleaver that wouldn't fit a slot &mdash; while others, maybe a paring knife a child could grab, or a blade you'd rather not have glinting at eye level, are better off partly hidden in a zoned slot. For a single-cook household that already knows it wants one storage style consistently, that same flexibility is just unused capacity: you'll settle into using one side of the block and the other becomes the thing that makes the block bigger than it needed to be. The honest framing is that this design is a genuine solution to a real but narrow problem &mdash; mixed storage preferences within one household &mdash; and added bulk for anyone who doesn't have that problem to begin with.</p>
+  </section>
+
+  <!-- VS THE OTHER TWO SYOKAMI SETS -->
+  <section id="lineup" class="prose">
+    <div class="kicker"><span class="eyebrow">The SYOKAMI lineup</span></div>
+    <h2 class="h2">How this compares to the foldable and detachable SYOKAMI blocks already covered</h2>
+    <p>SYOKAMI now has three distinct answers to the same basic question &mdash; what should a magnetic knife block actually do beyond hold knives &mdash; and each one picks a different axis to build around. The <a href="/syokami-knife-sets-compared">foldable acacia block</a> is built around disappearing: it folds flat and goes in a drawer, and its listing names nothing else beyond that one feature, a plain acacia finish and no stated sharpener. The <a href="/syokami-knife-sets-compared">detachable table-service block</a> is built around mobility to a specific destination: its steak-knife section splits off and travels to the dining table, paired with a built-in sharpener, a wood handle and a Damascus-pattern finish, but with no steel grade or edge angle stated anywhere in its own listing. This dual-storage block is built around neither disappearing nor traveling &mdash; it stays fixed on the counter and instead offers a choice of how each individual knife is stored within that one fixed footprint.</p>
+    <p>Measured purely on what each listing is willing to name, this dual-storage set is the most specific of the three about its blades: it's the only one with a stated DIN steel designation, a hardness range, and an edge angle. Measured on what each block actually does differently day to day, none of the three overlaps with either of the others. If counter space is the problem, the foldable block solves it and this one doesn't. If getting steak knives to a dining table is the problem, the detachable block solves it and this one doesn't. If the problem is genuinely wanting both an open magnetic face and covered slots in the same kitchen, this is the only one of the three built for that, and it's the only one that also tells you what steel you're buying.</p>
+  </section>
+
+  <!-- METHOD -->
+  <section id="how" class="prose">
+    <div class="kicker"><span class="eyebrow">Our method</span></div>
+    <h2 class="h2">How we researched this review</h2>
+    <div class="cols">
+      <div class="panel">
+        <span class="eyebrow">What we did</span>
+        <h3>Read the listing, checked it against the other two SYOKAMI sets</h3>
+        <p>We read SYOKAMI's published listing for this exact ASIN &mdash; the storage design, the steel designation, the hardness range, the edge angle, the named contents &mdash; and set each specific claim against the foldable and detachable SYOKAMI sets we've already compared elsewhere on this site. Where the listing was specific, we repeated the specific figure. Where it wasn't, including the full knife-by-knife breakdown of the fifteen pieces and the sharpener's mechanism, we said so instead of filling the gap.</p>
+      </div>
+      <div class="panel">
+        <span class="eyebrow">What we didn't</span>
+        <h3>We don't run a testing lab</h3>
+        <p>We do not physically test this knife set, we do not own it, and we have not used it for any period of time. We don't publish an invented score out of ten, and this listing carries no verified rating or review count for us to paraphrase, so we haven't attributed any opinions to owners. Magnetic grip strength, slot wear and edge retention over years of use are measured in laboratories with pull-test rigs and repeated-cut machines, not by a writer's afternoon in a kitchen, and we're not pretending otherwise.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERDICT -->
+  <section id="verdict" class="prose">
+    <div class="kicker"><span class="eyebrow">The bottom line</span></div>
+    <h2 class="h2">The verdict</h2>
+    <p>This is SYOKAMI's most specified listing of the three magnetic sets we've now covered from the brand, and the dual-storage pitch holds up better than "two features for the price of one" skepticism would suggest, because the two storage styles genuinely don't conflict with each other on one fixed block &mdash; you're choosing per knife, not compromising the whole set. The steel claim is also the most specific of the three: a named DIN standard, a hardness range, and a 15-degree edge that matches the foldable block's own stated angle. What you're not getting is either of the other two sets' single-minded advantages &mdash; this block doesn't fold away to reclaim counter space, and it doesn't send a dedicated section to the dining table.</p>
+    <p>Buy it if your kitchen genuinely has knives you want visible and knives you'd rather keep partly covered, and you're comfortable giving up some counter space to a block built for both. Don't buy it expecting the foldable block's disappearing act or the detachable block's built-in trip to the table &mdash; this set isn't selling either of those, and shouldn't be judged against them on its own published terms. Judged on what it actually states, it's the SYOKAMI listing with the most to check and the least left unstated.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="kicker"><span class="eyebrow">FAQ</span></div>
+    <h2 class="h2">Common questions</h2>
+    <div class="panel faq" style="margin-top:22px">
+      <details open><summary>Does the dual-storage block physically change shape to switch storage styles?</summary><p>No. The listing describes a single block with both an open magnetic face and built-in zoned slots available at the same time, with no hinge, fold or other moving part described. The "switch" is simply which surface you place a given knife against each time you put it away, not a mechanism you operate on the block itself.</p></details>
+      <details><summary>Is DIN 1.4116 a good steel for a kitchen knife?</summary><p>It's a widely used German standard for chromium-molybdenum stainless steel in mid-range kitchen cutlery, generally chosen for a reasonable balance of edge retention and corrosion resistance rather than as a premium specialty alloy. Paired with the listing's stated HRC 56&ndash;58 hardness, that puts it in a sensible mid-range for a knife set meant for regular household use.</p></details>
+      <details><summary>How does this set compare to SYOKAMI's foldable and detachable blocks?</summary><p>All three are SYOKAMI magnetic blocks built around a different idea. The foldable block folds flat for drawer storage; the detachable block sends its steak-knife section to the dining table; this one offers both an open magnetic face and zoned slots on one fixed block. This is also the only one of the three with a named steel designation and a stated edge angle, though it shares its 15-degree edge angle with the foldable block.</p></details>
+      <details><summary>What exactly are the fifteen pieces in this set?</summary><p>The listing names six steak knives, a pair of kitchen shears and a sharpener specifically, plus the block itself. The remaining six or seven pieces are almost certainly the everyday prep knives, but the listing doesn't itemize them by name or blade length, so check the product images on the live listing before buying if the exact mix matters to you.</p></details>
+    </div>
+  </section>
+
+  <!-- KEEP READING -->
+  <section id="keep-reading" class="keep-reading">
+    <div class="kicker"><span class="eyebrow">Keep reading</span></div>
+    <h2 class="h2">Related on Best Knife Sets</h2>
+    <div class="panel" style="margin-top:22px">
+      <ul>
+        <li><a href="/syokami-knife-sets-compared">SYOKAMI's Two Magnetic Block Sets: Foldable Acacia vs Detachable Table Service</a><span>The two other SYOKAMI block designs, and the single feature each one is built around.</span></li>
+        <li><a href="/blue-resin-damascus-knife-sets-compared">Two Blue-Resin Damascus Sets Compared</a><span>Another pair of listings weighing a named steel core against a pattern-only claim.</span></li>
+        <li><a href="/hexclad-japanese-damascus-knife-set-review">HexClad Green 7-Piece Japanese Damascus Knife Set: Full Review</a><span>A different brand's magnetic walnut block and a stated 12-degree edge, reviewed the same way.</span></li>
+        <li><a href="/hoshanho-16-piece-listings-compared">HOSHANHO's Two 16-Piece Listings: What the Pricier One Adds</a><span>Another brand with two near-identical listings and a gap worth checking before buying.</span></li>
+        <li><a href="/emojoy-titanium-steel-knife-set-review">Emojoy 17-Piece Titanium Steel Knife Set: Full Review</a><span>A different steel designation claim, checked the same way against what the listing actually states.</span></li>
+        <li><a href="/guides">Browse every guide on the site</a><span>The full library of comparisons and buying guides, updated as prices change.</span></li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<footer class="site"><div class="wrap">
+  <div class="fbrand">Best Knife Sets</div>
+  <p>Independent, research-based comparisons of kitchen knife sets.</p>
+  <p style="margin:.5rem 0 0"><a href="/about">About</a> &middot; <a href="/guides">All guides</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a></p>
+  <p>Reader-supported: we may earn a commission when you buy through our links, at no additional cost to you. Comparisons are based on published specs and current listings; we do not physically test products. Prices change frequently — confirm the current price on Amazon before buying. As an Amazon Associate, we earn from qualifying purchases. © 2026 Best Knife Sets.</p>
+</div></footer>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "SYOKAMI's Dual-Storage Magnetic Block: Full Review",
+ "description": "A third SYOKAMI design that tries to be both an open magnetic strip and a slotted block at once. Whether switching between the two storage styles is a real feature or a compromise that serves neither one well.",
+ "image": "https://best-knife-sets.com/images/hero-syokami-dual-storage-magnetic-block-review.webp",
+ "author": {
+  "@type": "Person",
+  "name": "Ilane Tall"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Best Knife Sets"
+ },
+ "datePublished": "2026-12-19",
+ "dateModified": "2026-12-19",
+ "mainEntityOfPage": "https://best-knife-sets.com/syokami-dual-storage-magnetic-block-review"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does the dual-storage block physically change shape to switch storage styles?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The listing describes a single block with both an open magnetic face and built-in zoned slots available at the same time, with no hinge, fold or other moving part described. The switch is simply which surface you place a given knife against each time you put it away."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is DIN 1.4116 a good steel for a kitchen knife?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's a widely used German standard for chromium-molybdenum stainless steel in mid-range kitchen cutlery, generally chosen for a reasonable balance of edge retention and corrosion resistance. Paired with the listing's stated HRC 56-58 hardness, that puts it in a sensible mid-range for regular household use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does this set compare to SYOKAMI's foldable and detachable blocks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All three are SYOKAMI magnetic blocks built around a different idea: the foldable block folds flat for drawer storage, the detachable block sends its steak-knife section to the dining table, and this one offers both an open magnetic face and zoned slots on one fixed block. This is the only one of the three with a named steel designation and a stated edge angle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What exactly are the fifteen pieces in this set?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The listing names six steak knives, a pair of kitchen shears and a sharpener specifically, plus the block itself. The remaining pieces are almost certainly the everyday prep knives, but the listing doesn't itemize them by name or blade length."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "SYOKAMI 15-Piece Kitchen Knife Set with Dual-Storage Magnetic Block | Double-Sided Magnetic & Zoned Slot Storage, DIN 1.4116 Steel, Full-Tang, 6 Steak Knives, Shears & Sharpener, Christmas Gift",
+  "image": "https://best-knife-sets.com/images/amazon-B0HG9WN637.webp",
+  "brand": {
+    "@type": "Brand",
+    "name": "SYOKAMI"
+  }
+}
+</script>
+
+<script src="/site.js" defer></script>
+</body>
+</html>
