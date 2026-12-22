@@ -720,6 +720,16 @@
       "minutes": 15,
       "date": "2026-12-21",
       "featured": true
+    },
+    {
+      "slug": "cutluxe-knife-set-review",
+      "title": "Cutluxe 15-Piece Knife Set: Full Review",
+      "description": "A walnut block, pakkawood handles and a full-tang claim from a brand that sells almost nothing else in this catalogue. What the Artisan Series name is actually attached to, knife by knife.",
+      "category": "Review",
+      "hero": "hero-cutluxe-knife-set-review",
+      "minutes": 16,
+      "date": "2026-12-22",
+      "featured": true
     }
   ]
 }
