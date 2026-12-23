@@ -730,6 +730,16 @@
       "minutes": 16,
       "date": "2026-12-22",
       "featured": true
+    },
+    {
+      "slug": "paudin-knife-sets-compared",
+      "title": "PAUDIN's Two Knife Sets: G10 Handle vs Japanese-Style Sharpener Block",
+      "description": "One PAUDIN block pairs German 1.4116 steel with a G10 handle, the other leans into a Japanese-style edge with a built-in sharpener. Sixteen pieces against seventeen, and two different pitches under one name.",
+      "category": "Comparison",
+      "hero": "hero-paudin-knife-sets-compared",
+      "minutes": 15,
+      "date": "2026-12-23",
+      "featured": true
     }
   ]
 }
