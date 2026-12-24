@@ -740,6 +740,16 @@
       "minutes": 15,
       "date": "2026-12-23",
       "featured": true
+    },
+    {
+      "slug": "henckels-steak-knife-set-review",
+      "title": "HENCKELS 8-Piece Steak Knife Set: Full Review",
+      "description": "Micro-serrated edges and a black handle, sold as a set of eight rather than folded into a block. Whether buying steak knives separately beats the six that come free in most blocks already covered on this site.",
+      "category": "Review",
+      "hero": "hero-henckels-steak-knife-set-review",
+      "minutes": 14,
+      "date": "2026-12-24",
+      "featured": true
     }
   ]
 }
