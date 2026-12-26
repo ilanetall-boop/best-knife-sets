@@ -760,6 +760,16 @@
       "minutes": 17,
       "date": "2026-12-25",
       "featured": true
+    },
+    {
+      "slug": "best-knife-sets-that-resist-rust-and-stay-sharp",
+      "title": "The Knife Sets Built Specifically to Resist Rust and Hold an Edge",
+      "description": "Three sets that put rust resistance and years-long sharpness in their own marketing copy, not just \"stainless steel\" boilerplate. What each claim actually rests on.",
+      "category": "Roundup",
+      "hero": "hero-best-knife-sets-that-resist-rust-and-stay-sharp",
+      "minutes": 15,
+      "date": "2026-12-26",
+      "featured": true
     }
   ]
 }
