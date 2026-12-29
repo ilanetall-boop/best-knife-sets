@@ -790,6 +790,16 @@
       "minutes": 16,
       "date": "2026-12-28",
       "featured": true
+    },
+    {
+      "slug": "best-knife-sets-under-50",
+      "title": "The Best Kitchen Knife Sets Under $50",
+      "description": "Under fifty dollars still buys a full block with a sharpener and a published piece count, if you know which claims to check. Three that hold up.",
+      "category": "Roundup",
+      "hero": "hero-best-knife-sets-under-50",
+      "minutes": 14,
+      "date": "2026-12-29",
+      "featured": true
     }
   ]
 }
