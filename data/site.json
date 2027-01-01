@@ -820,6 +820,16 @@
       "minutes": 14,
       "date": "2026-12-31",
       "featured": true
+    },
+    {
+      "slug": "best-magnetic-block-knife-sets",
+      "title": "The Best Magnetic Knife Blocks, for Cooks Done With Slots",
+      "description": "A slotted block only works if every knife matches its slot. Three magnetic blocks that hold whatever shape of knife you own, and what magnetic storage asks of you in return.",
+      "category": "Roundup",
+      "hero": "hero-best-magnetic-block-knife-sets",
+      "minutes": 18,
+      "date": "2027-01-01",
+      "featured": true
     }
   ]
 }
