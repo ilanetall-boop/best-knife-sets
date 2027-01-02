@@ -830,6 +830,16 @@
       "minutes": 18,
       "date": "2027-01-01",
       "featured": true
+    },
+    {
+      "slug": "is-a-knife-set-worth-it-or-buy-knives-one-by-one",
+      "title": "Is a Knife Set Worth It, or Should You Buy Knives One at a Time",
+      "description": "A set guarantees a block and a sharpener on day one. Buying piece by piece guarantees you only pay for knives you'll use. The real trade-off behind both choices.",
+      "category": "Buying guide",
+      "hero": "hero-is-a-knife-set-worth-it-or-buy-knives-one-by-one",
+      "minutes": 15,
+      "date": "2027-01-02",
+      "featured": true
     }
   ]
 }
